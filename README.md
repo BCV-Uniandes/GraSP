@@ -136,13 +136,15 @@ If you find GraSP or TAPIS useful for your research (or its previous versions, P
 
 ```BibTeX
 @article{ayobi2024pixelwise,
-      title={Pixel-Wise Recognition for Holistic Surgical Scene Understanding}, 
-      author={Nicol{\'a}s Ayobi and Santiago Rodr{\'i}guez and Alejandra P{\'e}rez and Isabela Hern{\'a}ndez and Nicol{\'a}s Aparicio and Eug{\'e}nie Dessevres and Sebasti{\'a}n Peña and Jessica Santander and Juan Ignacio Caicedo and Nicol{\'a}s Fernández and Pablo Arbel{\'a}ez},
-      year={2024},
-      url={https://arxiv.org/abs/2401.11174},
-      eprint={2401.11174},
-      journal={arXiv},
-      primaryClass={cs.CV}
+      title = {Pixel-wise recognition for holistic surgical scene understanding},
+      journal = {Medical Image Analysis},
+      volume = {106},
+      pages = {103726},
+      year = {2025},
+      issn = {1361-8415},
+      doi = {https://doi.org/10.1016/j.media.2025.103726},
+      url = {https://www.sciencedirect.com/science/article/pii/S1361841525002737},
+      author = {Nicolás Ayobi and Santiago Rodríguez and Alejandra Pérez and Isabela Hernández and Nicolás Aparicio and Eugénie Dessevres and Sebastián Peña and Jessica Santander and Juan Ignacio Caicedo and Nicolás Fernández and Pablo Arbeláez},
 }
 
 @InProceedings{ayobi2023matis,
